@@ -10,7 +10,7 @@
 <meta property="og:description" content="Authentic yoga, meditation and wellness retreats in Nepal. Himalayan yoga classes, meditation retreats and yoga teacher training in Kathmandu, Pokhara and the Annapurna region.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://nepalyoga.example.com/assets/images/hero/hero-slide-01.jpg">
-<link rel="preload" as="image" href="assets/images/hero/hero-slide-01.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="assets/images/hero/hero-slide-01.webp" type="image/webp" fetchpriority="high">
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,7 +44,7 @@
   }
   </script>
 </head>
-<body>
+<body class="home-page">
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="topbar">
@@ -53,17 +53,30 @@
     <a href="mailto:meehjeevan@gmail.com">meehjeevan@gmail.com</a>
     <a href="tel:+9779841380624">+977 9841380624</a>
     <span class="soc">
-      <a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" class="i" alt="" loading="lazy" decoding="async"></a>
-      <a href="#" aria-label="Facebook"><img src="assets/icons/facebook.svg" class="i" alt="" loading="lazy" decoding="async"></a>
-      <a href="#" aria-label="YouTube"><img src="assets/icons/youtube.svg" class="i" alt="" loading="lazy" decoding="async"></a>
+      <a href="#" aria-label="Instagram">
+        <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="Facebook">
+        <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="YouTube">
+        <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="5" width="20" height="14" rx="4"/>
+          <path d="m10 9 5 3-5 3z"/>
+        </svg>
+      </a>
     </span>
   </div>
 </div>
 
 <header id="hdr" class="hdr">
   <div class="container">
-    <a href="#home" class="logo"><img src="assets/logo/logo-standard-ivory.svg" alt="Nepal Yoga" height="46" loading="lazy" decoding="async"></a>
-    <button id="burger" class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a href="#home" class="logo"><img src="assets/logo/logo-standard-ivory.svg" alt="Nepal Yoga" height="46" decoding="async"></a>
     <nav id="nav" aria-label="Main">
       <ul>
         <li><a href="#home">Home</a></li>
@@ -94,6 +107,8 @@
         <li class="navbook"><button class="btn gold" data-book>Book Now</button></li>
       </ul>
     </nav>
+    <button class="btn gold" data-book>Book Now</button>
+    <button id="burger" class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -103,45 +118,43 @@
       <article class="slide active">
         <picture>
           <source srcset="assets/images/hero/hero-slide-01.webp" type="image/webp">
-          <img src="assets/images/hero/hero-slide-01.jpg" alt="Hero slide 1" width="2000" height="1333" loading="eager" fetchpriority="high" decoding="async">
+          <img src="assets/images/hero/hero-slide-01.jpg" alt="Person practicing tree pose on a cliff above the clouds at sunrise" width="2000" height="1333" loading="eager" fetchpriority="high" decoding="async" style="object-position: 62% 45%">
         </picture>
-        <div class="wrap">
-          <p class="eyebrow light">Featured Retreat</p>
+        <div class="wrap container">
+          <p class="eyebrow light">AUTHENTIC YOGA &amp; WELLNESS IN NEPAL</p>
           <h1>Find Your Balance<br>in the Himalayas</h1>
-          <p class="lead">Authentic yoga, meditation and wellness experiences in Nepal&rsquo;s most inspiring landscapes.</p>
+          <p class="lead">Reconnect with your mind, body and soul through authentic yoga, meditation and transformative Himalayan retreats.</p>
           <div class="btns">
-            <button class="btn ghost" data-book>Book via WhatsApp</button>
-            <a class="btn dark" href="#retreats">View Retreats</a>
+            <a class="btn gold" href="#retreats">Explore Our Retreats</a>
+            <a class="btn ghost" href="#about">Discover Nepal Yoga</a>
           </div>
         </div>
       </article>
       <article class="slide" aria-hidden="true">
         <picture>
           <source srcset="assets/images/hero/hero-slide-02.webp" type="image/webp">
-          <img src="assets/images/hero/hero-slide-02.jpg" alt="Hero slide 2" width="2000" height="1333" loading="lazy" decoding="async">
+          <img src="assets/images/hero/hero-slide-02.jpg" alt="Ama Dablam and snow-capped peaks in the Himalayas" width="2000" height="1333" loading="lazy" decoding="async" style="object-position: 50% 40%">
         </picture>
-        <div class="wrap">
-          <p class="eyebrow light">Meditation Retreat</p>
-          <h1>Silence &amp; Stillness</h1>
-          <p class="lead">Seven days of guided meditation in the peaceful hills of Pharping.</p>
+        <div class="wrap container">
+          <p class="eyebrow light">YOGA RETREATS</p>
+          <h2 class="h1">Escape the Ordinary.<br>Discover Inner Peace.</h2>
           <div class="btns">
-            <button class="btn ghost" data-book>Book via WhatsApp</button>
-            <a class="btn dark" href="#retreats">View Retreats</a>
+            <a class="btn gold" href="#retreats">View Retreats</a>
+            <button class="btn ghost" data-book>Book Your Journey</button>
           </div>
         </div>
       </article>
       <article class="slide" aria-hidden="true">
         <picture>
           <source srcset="assets/images/hero/hero-slide-03.webp" type="image/webp">
-          <img src="assets/images/hero/hero-slide-03.jpg" alt="Hero slide 3" width="2000" height="1334" loading="lazy" decoding="async">
+          <img src="assets/images/hero/hero-slide-03.jpg" alt="Woman meditating on a rock above clouds with Himalayan peaks beyond" width="2000" height="1334" loading="lazy" decoding="async" style="object-position: 50% 55%; scale: -1 1">
         </picture>
-        <div class="wrap">
-          <p class="eyebrow light">Yoga Trekking</p>
-          <h1>Himalayan Yoga Trek</h1>
-          <p class="lead">Ten days of yoga and trekking through the Annapurna region.</p>
+        <div class="wrap container">
+          <p class="eyebrow light">MEDITATION &amp; WELLNESS</p>
+          <h2 class="h1">Breathe. Balance.<br>Transform.</h2>
           <div class="btns">
-            <button class="btn ghost" data-book>Book via WhatsApp</button>
-            <a class="btn dark" href="#retreats">View Retreats</a>
+            <a class="btn gold" href="#services">Explore Wellness</a>
+            <a class="btn ghost" href="#contact">Contact Us</a>
           </div>
         </div>
       </article>
@@ -281,22 +294,82 @@
   </section>
 
   <section class="immersive" data-parallax>
-    <img src="assets/images/other/illustration-06.svg" alt="Immersive placeholder" loading="lazy" decoding="async">
-    <div class="ov">
-      <h2>Breathe in the Himalayas</h2>
-      <p>From Kathmandu Valley to the Annapurna foothills, discover Nepal&rsquo;s sacred beauty through yoga and meditation.</p>
+    <img src="assets/images/retreats/illustration-09.svg" alt="Himalayan panorama (placeholder)" loading="lazy" decoding="async">
+    <div class="ov reveal">
+      <h2>More Than Yoga.<br>A Journey Within.</h2>
+      <p>Experience the peace of the Himalayas, the wisdom of ancient traditions and the beauty of mindful living.</p>
+      <button class="btn gold" data-book>Discover the Experience</button>
     </div>
   </section>
 
   <section id="why" class="sec container why">
     <div class="whyimg reveal">
-      <img src="assets/images/other/illustration-07.svg" alt="Why placeholder" loading="lazy" decoding="async">
+      <img src="assets/images/about/illustration-01.svg" alt="Yoga in nature (placeholder)" loading="lazy" decoding="async">
     </div>
-    <div class="whylist reveal">
-      <li><img src="assets/icons/lotus.svg" class="i" alt="" loading="lazy" decoding="async"><div><h3>Authentic Tradition</h3><p>Traditional yoga and meditation rooted in Nepali heritage.</p></div></li>
-      <li><img src="assets/icons/lotus.svg" class="i" alt="" loading="lazy" decoding="async"><div><h3>Himalayan Setting</h3><p>Practice amid the quiet and majesty of the Himalayas.</p></div></li>
-      <li><img src="assets/icons/lotus.svg" class="i" alt="" loading="lazy" decoding="async"><div><h3>Mindful Living</h3><p>Slow down, breathe, and reconnect with yourself.</p></div></li>
-      <li><img src="assets/icons/lotus.svg" class="i" alt="" loading="lazy" decoding="async"><div><h3>Warm Hospitality</h3><p>Nepali warmth creates space for rest, learning and renewal.</p></div></li>
+    <div>
+      <header class="head left reveal">
+        <p class="eyebrow">WHY NEPAL YOGA</p>
+        <h2>Practice with Purpose</h2>
+      </header>
+      <ul class="whylist">
+        <li class="reveal">
+          <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3c3 4 3 8 0 12-3-4-3-8 0-12zM5 12c3 0 5 2 7 6M19 12c-3 0-5 2-7 6"/>
+          </svg>
+          <div>
+            <h3>Authentic Yoga Traditions</h3>
+            <p>A short, honest description to be refined with the Nepal Yoga team.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 20 9 7l4 6 3-4 6 11z"/>
+          </svg>
+          <div>
+            <h3>Himalayan Natural Surroundings</h3>
+            <p>A short, honest description to be refined with the Nepal Yoga team.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M8 13c2 3 6 3 8 0"/>
+          </svg>
+          <div>
+            <h3>Mindful Wellness Experiences</h3>
+            <p>A short, honest description to be refined with the Nepal Yoga team.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 21c1-5 15-5 16 0"/>
+          </svg>
+          <div>
+            <h3>Personalized Guidance</h3>
+            <p>A short, honest description to be refined with the Nepal Yoga team.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 11 12 3l9 8v10H3z"/>
+          </svg>
+          <div>
+            <h3>Welcoming Environment</h3>
+            <p>A short, honest description to be refined with the Nepal Yoga team.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="m15 9-2 5-5 1 2-5z"/>
+          </svg>
+          <div>
+            <h3>Cultural and Spiritual Discovery</h3>
+            <p>A short, honest description to be refined with the Nepal Yoga team.</p>
+          </div>
+        </li>
+      </ul>
     </div>
   </section>
 

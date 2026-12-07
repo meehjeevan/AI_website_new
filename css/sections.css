@@ -9,7 +9,6 @@
   color: #fff;
   overflow: hidden;
   background: var(--forest);
-  margin-top: -36px;
 }
 .slide {
   position: absolute;
@@ -29,10 +28,6 @@
   object-fit: cover;
 }
 .slide.active img { animation: kb 9s ease-out forwards; }
-
-@media (prefers-reduced-motion: reduce) {
-  .slide.active img { animation: none; }
-}
 .slide:before {
   content: "";
   position: absolute;
@@ -55,7 +50,6 @@
   letter-spacing: -.02em;
   margin: 10px 0 24px;
 }
-.slide h1, .slide .h1 { margin: 6px 0 20px; }
 .lead {
   max-width: 540px;
   font-size: 1.2rem;
@@ -68,6 +62,17 @@
   padding: 15px 2px;
 }
 .slide .ghost:hover { background: none; color: var(--gold); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .slide .wrap > * { opacity: 0; transform: translateY(24px); }
+  .slide.active .wrap > * { animation: hero-enter .9s var(--ease) forwards; }
+  .slide.active .wrap > :is(h1, h2) { animation-delay: .15s; }
+  .slide.active .wrap > .lead { animation-delay: .3s; }
+  .slide.active .wrap > .btns { animation-delay: .45s; }
+}
+@keyframes hero-enter {
+  to { opacity: 1; transform: none; }
+}
 
 .count {
   position: absolute;
@@ -146,9 +151,7 @@
 
 @media (min-width: 961px) {
   .slide:first-child h1 { font-size: clamp(2.8rem, 6vw, 5.6rem); }
-}
-@media (max-width: 960px) {
-  .slide { padding-top: 170px; }
+  .slide h2 + .btns { margin-top: 30px; }
 }
 @media (max-width: 960px) {
   .hero { height: max(740px, 92vh); }
@@ -163,7 +166,6 @@
   }
   .lead { display: none; }
   .slide { padding-bottom: 100px; }
-  .slide { padding-bottom: 130px; }
   .slide h1, .slide .h1 { font-size: 2.9rem; }
   .count { display: none; }
   .ctl { justify-content: flex-start; padding-left: 20px; }
@@ -270,6 +272,10 @@
 .ov h2 { color: #fff; margin-bottom: 18px; }
 .ov p { margin-bottom: 28px; }
 
+@media (max-width: 640px) {
+  .immersive img { inset: 0; height: 100%; }
+}
+
 /* Why */
 .why {
   display: grid;
@@ -310,8 +316,13 @@
 .whylist p { font-size: .92rem; }
 
 @media (max-width: 960px) {
+  .why { grid-template-columns: 1fr; gap: 48px; }
   .whyimg:before { inset: 16px 0 -16px 16px; }
   .whyimg { margin-right: 16px; }
+}
+
+@media (max-width: 640px) {
+  .why .whylist { grid-template-columns: 1fr; }
 }
 
 /* Training / programs */
@@ -485,12 +496,3 @@ blockquote cite {
 
 /* Totop show */
 .totop.show { opacity: 1; pointer-events: auto; }
-
-@media (max-width: 960px) {
-  .slide { padding-top: 160px; padding-bottom: 110px; }
-}
-@media (max-width: 640px) {
-  .hero { height: max(740px, 92vh); }
-  .slide { padding-top: 160px; padding-bottom: 110px; }
-  .hero { height: 86vh; }
-}

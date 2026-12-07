@@ -28,9 +28,15 @@ NY.nav = function () {
   };
 
   const mob = matchMedia("(max-width:960px)");
+  const isHomepage = Boolean(h.closest(".home-page"));
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
   n.querySelectorAll(".dd-btn").forEach((d) => {
     d.onclick = (e) => {
+      if (mob.matches && isHomepage) {
+        location.hash = d.nextElementSibling.querySelector("a").hash;
+        return;
+      }
       if (mob.matches) {
         e.preventDefault();
         const p = d.parentElement;
@@ -61,9 +67,14 @@ NY.nav = function () {
     (es) => {
       es.forEach((e) => {
         if (!e.isIntersecting) return;
-        items.forEach((x) =>
-          x.el.classList.toggle("active", x.id === e.target.id)
-        );
+        const active = items.find((x) => x.id === e.target.id);
+        items.forEach((x) => x.el.classList.toggle("active", x === active));
+        if (active && isHomepage && mob.matches) {
+          n.scrollTo({
+            left: active.el.getBoundingClientRect().left - n.getBoundingClientRect().left + n.scrollLeft - 24,
+            behavior: reducedMotion.matches ? "auto" : "smooth"
+          });
+        }
       });
     },
     { rootMargin: "-45% 0px -50% 0px" }
