@@ -210,7 +210,13 @@
 }
 #services .svc { grid-column: span 4; counter-increment: s; }
 #services .svc:nth-child(3n+2) { margin-top: 72px; }
-.svc img { aspect-ratio: 4/5; }
+.svc img {
+  aspect-ratio: 4/5;
+  width: 100%;
+  object-fit: cover;
+  transition: transform .8s var(--ease);
+}
+.svc:hover img { transform: scale(1.06); }
 .svc:nth-child(3n+2) img { aspect-ratio: 1; }
 .svc h3:before {
   content: "0" counter(s);

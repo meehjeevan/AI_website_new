@@ -36,7 +36,7 @@ NY.retreats = async function () {
       .filter((x) => f === "all" || x.category === f)
       .map(
         (x, k) =>
-          `<article class="rc reveal in" style="--d:${k * 0.06}s"><div class="imgw"><img src="${x.image}" alt="${x.title} (placeholder image)" loading="lazy"><span class="tag">${lab[x.category]}</span></div><div class="rb"><p class="dur">${x.duration}</p><h3>${x.title}</h3><p class="meta">${pin} ${x.location} \u00b7 ${x.level}</p><div class="rf"><span class="price">${x.price}</span><button class="wl" data-book data-program="${x.title}">WhatsApp Enquiry</button><a class="arrow" href="#retreats">View Details</a></div></div></article>`
+          `<article class="rc reveal in" style="--d:${k * 0.06}s"><div class="imgw"><img src="${x.image}" alt="${x.title} (placeholder image)" loading="lazy"><span class="tag">${lab[x.category]}</span></div><div class="rb"><p class="dur">${x.duration}</p><h3>${x.title}</h3><p class="meta">${pin} ${x.location}</p><div class="rf"><span class="price">${x.price ? x.price : "Enquire"}</span><button class="wl" data-book data-program="${x.title}">WhatsApp Enquiry</button><a class="arrow" href="#retreats">View Details</a></div></div></article>`
       )
       .join("");
   };
