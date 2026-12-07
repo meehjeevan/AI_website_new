@@ -1,0 +1,11 @@
+# robots.txt — Nepal Yoga
+
+User-agent: *
+Allow: /
+
+# Disallow internal development directories
+Disallow: /reference/
+Disallow: /assets/data/asset-extraction.json
+
+# Sitemap location
+Sitemap: https://nepalyoga.example.com/sitemap.xml
