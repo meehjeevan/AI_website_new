@@ -51,6 +51,14 @@ NY.nav = function () {
       const p = d.parentElement;
       const o = p.classList.toggle("open");
       d.setAttribute("aria-expanded", String(o));
+      // close sibling dropdowns
+      n.querySelectorAll(".has-dd.open").forEach((sib) => {
+        if (sib !== p) {
+          sib.classList.remove("open");
+          const sibBtn = sib.querySelector(".dd-btn");
+          if (sibBtn) sibBtn.setAttribute("aria-expanded", "false");
+        }
+      });
     };
   });
 
@@ -85,7 +93,15 @@ NY.nav = function () {
     t && spy.observe(t);
   });
 
-  n.querySelectorAll("a").forEach((a) => (a.onclick = close));
+  document.addEventListener("click", (e) => {
+    if (!n.contains(e.target)) {
+      n.querySelectorAll(".has-dd.open").forEach((dd) => {
+        dd.classList.remove("open");
+        const btn = dd.querySelector(".dd-btn");
+        if (btn) btn.setAttribute("aria-expanded", "false");
+      });
+    }
+  });
   addEventListener("keydown", (e) => {
     if (e.key === "Escape") close();
   });
